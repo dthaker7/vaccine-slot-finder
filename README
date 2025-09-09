@@ -1,0 +1,8 @@
+# Vaccine Slot Finder
+
+This Python console application fetches available COVID-19 vaccine slots by PIN code using the CoWIN API.
+
+## How to Run
+
+```bash
+python vaccine_slot_finder.py
